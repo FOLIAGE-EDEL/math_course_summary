@@ -1,0 +1,70 @@
+{
+  "course": "课程名",
+  "updated": "",
+  "methods": [
+    {
+      "id": "M01",
+      "kind": "method",
+      "name": "分式化整式",
+      "status": "active",
+      "trick": "当我要 求含 1/x 的分式函数的值域/最值时（题面出现 1/x，或变量落在分母上）→ 想到这招",
+      "action": "两边乘分母，凑成关于 x 的二次方程，令 Δ≥0 反解 y",
+      "why": "判别式直接给出参数范围，还能定位取等",
+      "bounds": "先确认分母非零；Δ 的范围要回代验证取等",
+      "first": "第01讲",
+      "appearances": [
+        {
+          "lecture": "第01讲",
+          "example": "例1",
+          "time": "00:07:40",
+          "scene": "求 y=x+1/x 的值域"
+        }
+      ],
+      "evolution": [],
+      "evidence": [
+        {
+          "lecture": "第01讲",
+          "example": "例1",
+          "video": "v1",
+          "kind": "补充",
+          "time": "00:07:40",
+          "quote": "他做的是：两边乘 x"
+        }
+      ],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "F01",
+      "kind": "framework",
+      "name": "圆锥曲线定点定值题的流程",
+      "status": "active",
+      "trick": "当我要 处理'恒过定点/定值/与参数无关'的题 时 → 按下面顺序走",
+      "order": "① 先特殊值猜出目标 → ② 联立后消 x → ③ 用韦达把结果凑成与参数无关的形式 → ④ 验证",
+      "pitfall": "② 消错变量，得到四次式",
+      "hint": "抛物线就消横轴",
+      "first": "第01讲",
+      "appearances": [
+        {
+          "lecture": "第01讲",
+          "example": "例1",
+          "time": "00:12:05",
+          "scene": "求直线恒过的定点"
+        }
+      ],
+      "evolution": [],
+      "evidence": [
+        {
+          "lecture": "第01讲",
+          "example": "例1",
+          "video": "v1",
+          "kind": "原话",
+          "time": "00:12:05",
+          "quote": "你先记着它过 (1,0)，下面我们证它一定过"
+        }
+      ],
+      "aliases": [],
+      "notes": ""
+    }
+  ]
+}
